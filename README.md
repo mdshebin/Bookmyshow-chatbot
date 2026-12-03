@@ -1,2 +1,17 @@
-# Bookmyshow-chatbot
-An AI-powered BookMyShow chatbot developed using Python in Google Colab. It helps users interact through a conversational interface to explore movie-related information and provides an interactive chatbot experience..
+
+# BookMyShow Chatbot
+
+## About the Project
+A Python-based chatbot inspired by BookMyShow, designed to help users interact with a movie booking system.
+
+## Technologies Used
+- Python
+- Google Colab
+
+## Features
+- Chatbot interaction
+- User-friendly interface
+
+## Project
+Developed as a learning project to explore Python programming and chatbot development.
+
